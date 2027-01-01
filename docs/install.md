@@ -45,6 +45,8 @@ For Continue, replace `.agents/skills` in both commands with `.continue/skills`.
 
 ### Skills.sh
 
+For a reproducible installation, review the publisher and pin a reviewed Git commit. Apply the same review before updating a marketplace plugin.
+
 ```sh
 npx skills add ifthenelse/Tech-budget --skill tech-budget
 ```
@@ -64,4 +66,4 @@ Follow the skill-specific prerequisites even when your agent can load the instru
 
 ### Billing access
 
-Provide any available provider billing credentials through the environment of the process executing the checks. The skill uses `gh`, `curl` and `jq` where applicable, plus supported provider billing consoles. Use the provider console when no billing credential or endpoint is available. Report missing totals as unknown.
+Read totals in the provider billing console or use an approved read-only API client. Keep credentials local to that client. Report missing totals as unknown.
