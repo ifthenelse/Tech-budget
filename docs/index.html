@@ -9,7 +9,7 @@
   <meta property="og:title" content="Tech Budget">
   <meta property="og:description" content="Agent skill for tracking monthly GitHub, OpenAI, Mistral and Claude spending and recording project budget rules in AGENTS.md.">
   <meta property="og:url" content="https://ifthenelse.github.io/Tech-budget/">
-  <meta property="og:image" content="assets/icon.png">
+  <meta property="og:image" content="assets/social.png">
   <title>Tech Budget</title>
   <link rel="canonical" href="https://ifthenelse.github.io/Tech-budget/">
   <link rel="icon" type="image/png" href="assets/icon.png">
@@ -37,26 +37,23 @@
     <section class="row" id="install">
       <h2>Install</h2>
       <div>
-        <p>Run a command from your project directory with Node.js 22.20 or later and npm.</p>
-        <p><a href="https://skills.sh/ifthenelse/tech-budget/tech-budget">Find Tech Budget on Skills.sh</a>. Run this command to choose an agent.</p>
+        <p>Choose an installation method for your agent.</p>
+        <h3>Codex marketplace</h3>
+        <pre tabindex="0"><code>codex plugin marketplace add ifthenelse/Tech-budget
+codex plugin add tech-budget@tech-budget</code></pre>
+        <h3>Claude Code marketplace</h3>
+        <pre tabindex="0"><code>/plugin marketplace add ifthenelse/Tech-budget
+/plugin install tech-budget@tech-budget</code></pre>
+        <h3>Gemini CLI</h3>
+        <pre tabindex="0"><code>gemini skills install https://github.com/ifthenelse/Tech-budget.git --scope workspace</code></pre>
+        <h3>Other agents</h3>
+        <p>For Cursor, GitHub Copilot, Windsurf, Cline, Amp, Antigravity, OpenClaw, Goose or Hermes Agent, run this from your project:</p>
+        <pre tabindex="0"><code>mkdir -p .agents/skills
+git clone https://github.com/ifthenelse/Tech-budget.git .agents/skills/tech-budget</code></pre>
+        <p>For Continue, use <code>.continue/skills</code> as the directory.</p>
+        <h3>Skills.sh</h3>
         <pre tabindex="0"><code>npx skills add ifthenelse/Tech-budget --skill tech-budget</code></pre>
-        <dl class="install-commands" aria-label="Commands by agent">
-          <div><dt>Claude Code</dt><dd><code>npx skills add ifthenelse/Tech-budget --skill tech-budget -a claude-code</code></dd></div>
-          <div><dt>Cursor</dt><dd><code>npx skills add ifthenelse/Tech-budget --skill tech-budget -a cursor</code></dd></div>
-          <div><dt>Codex</dt><dd><code>npx skills add ifthenelse/Tech-budget --skill tech-budget -a codex</code></dd></div>
-          <div><dt>GitHub Copilot</dt><dd><code>npx skills add ifthenelse/Tech-budget --skill tech-budget -a github-copilot</code></dd></div>
-          <div><dt>Windsurf</dt><dd><code>npx skills add ifthenelse/Tech-budget --skill tech-budget -a windsurf</code></dd></div>
-          <div><dt>Gemini CLI</dt><dd><code>npx skills add ifthenelse/Tech-budget --skill tech-budget -a gemini-cli</code></dd></div>
-          <div><dt>Cline</dt><dd><code>npx skills add ifthenelse/Tech-budget --skill tech-budget -a cline</code></dd></div>
-          <div><dt>Amp</dt><dd><code>npx skills add ifthenelse/Tech-budget --skill tech-budget -a amp</code></dd></div>
-          <div><dt>Antigravity</dt><dd><code>npx skills add ifthenelse/Tech-budget --skill tech-budget -a antigravity</code></dd></div>
-          <div><dt>OpenClaw</dt><dd><code>npx skills add ifthenelse/Tech-budget --skill tech-budget -a openclaw</code></dd></div>
-          <div><dt>Hermes Agent</dt><dd><code>npx skills add ifthenelse/Tech-budget --skill tech-budget -a hermes-agent --global</code></dd></div>
-          <div><dt>Continue</dt><dd><code>npx skills add ifthenelse/Tech-budget --skill tech-budget -a continue</code></dd></div>
-          <div><dt>Goose</dt><dd><code>npx skills add ifthenelse/Tech-budget --skill tech-budget -a goose</code></dd></div>
-        </dl>
-        <p>Hermes Agent installs globally in its active profile. Open or reload your agent and ask it to use <code>tech-budget</code>.</p>
-        <p><a href="https://github.com/ifthenelse/Tech-budget/blob/main/docs/install.md">Aider, manual installation and prerequisites</a></p>
+        <p><a href="https://github.com/ifthenelse/Tech-budget/blob/main/docs/install.md">Aider and prerequisites</a></p>
       </div>
     </section>
     <section class="row" id="use">
