@@ -1,29 +1,53 @@
 # Install Tech Budget
 
-[Skills.sh listing](https://skills.sh/ifthenelse/tech-budget/tech-budget)
+## Installation
 
-Run one command from your project directory with Node.js 22.20 or later and npm. The Skills.sh command prompts you to select an agent. The other commands target a specific client.
+### Codex marketplace
 
-| Install via | Command |
+```sh
+codex plugin marketplace add ifthenelse/Tech-budget
+codex plugin add tech-budget@tech-budget
+```
+
+### Claude Code marketplace
+
+Inside Claude Code, run:
+
+```text
+/plugin marketplace add ifthenelse/Tech-budget
+/plugin install tech-budget@tech-budget
+```
+
+### Gemini CLI
+
+```sh
+gemini skills install https://github.com/ifthenelse/Tech-budget.git --scope workspace
+```
+
+### Other agents
+
+In the root of your project, choose the skill directory for your client and clone the repository into it. These are project-level skill directories.
+
+| Agents | Directory |
 | --- | --- |
-| Skills.sh | `npx skills add ifthenelse/Tech-budget --skill tech-budget` |
-| Claude Code | `npx skills add ifthenelse/Tech-budget --skill tech-budget -a claude-code` |
-| Cursor | `npx skills add ifthenelse/Tech-budget --skill tech-budget -a cursor` |
-| Codex | `npx skills add ifthenelse/Tech-budget --skill tech-budget -a codex` |
-| GitHub Copilot | `npx skills add ifthenelse/Tech-budget --skill tech-budget -a github-copilot` |
-| Windsurf | `npx skills add ifthenelse/Tech-budget --skill tech-budget -a windsurf` |
-| Gemini CLI | `npx skills add ifthenelse/Tech-budget --skill tech-budget -a gemini-cli` |
-| Cline | `npx skills add ifthenelse/Tech-budget --skill tech-budget -a cline` |
-| Amp | `npx skills add ifthenelse/Tech-budget --skill tech-budget -a amp` |
-| Antigravity | `npx skills add ifthenelse/Tech-budget --skill tech-budget -a antigravity` |
-| OpenClaw | `npx skills add ifthenelse/Tech-budget --skill tech-budget -a openclaw` |
-| Hermes Agent | `npx skills add ifthenelse/Tech-budget --skill tech-budget -a hermes-agent --global` |
-| Continue | `npx skills add ifthenelse/Tech-budget --skill tech-budget -a continue` |
-| Goose | `npx skills add ifthenelse/Tech-budget --skill tech-budget -a goose` |
+| Cursor, GitHub Copilot, Windsurf, Cline, Amp, Antigravity, OpenClaw and Goose | `.agents/skills/` |
+| Continue | `.continue/skills/` |
+| Hermes Agent | `.agents/skills/` |
 
-Hermes Agent uses a global install in its active profile. Open or reload your agent in the target project and ask it to use `tech-budget`. In Codex, you can invoke `$tech-budget`. For GitHub Copilot, use an [Agent Skills-compatible client](https://docs.github.com/en/copilot/concepts/agents/about-agent-skills).
+For example, to install in the shared project skill directory:
 
-The client list includes the ten featured on the [Skills.sh homepage](https://skills.sh), plus Hermes Agent, Continue and Goose.
+```sh
+mkdir -p .agents/skills
+git clone https://github.com/ifthenelse/Tech-budget.git .agents/skills/tech-budget
+```
+
+For Continue, replace `.agents/skills` in both commands with `.continue/skills`. Open a new agent session and ask it to use `tech-budget`. See the [installation guide](install.md) for Aider and prerequisites.
+
+### Skills.sh
+
+```sh
+npx skills add ifthenelse/Tech-budget --skill tech-budget
+```
 
 ### Aider
 

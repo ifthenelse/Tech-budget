@@ -1,0 +1,17 @@
+{
+  "name": "tech-budget",
+  "owner": {
+    "name": "ifthenelse"
+  },
+  "plugins": [
+    {
+      "name": "tech-budget",
+      "source": "./",
+      "description": "Keep technology spending within budget.",
+      "strict": false,
+      "skills": [
+        "./"
+      ]
+    }
+  ]
+}
