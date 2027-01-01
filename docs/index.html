@@ -4,17 +4,17 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="light dark">
-  <meta name="description" content="Track monthly spending for GitHub, OpenAI, Mistral and Claude, with a default of zero extra spend.">
+  <meta name="description" content="Agent skill for tracking monthly GitHub, OpenAI, Mistral and Claude spending and recording project budget rules in AGENTS.md.">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Tech Budget">
-  <meta property="og:description" content="Track monthly spending for GitHub, OpenAI, Mistral and Claude, with a default of zero extra spend.">
+  <meta property="og:description" content="Agent skill for tracking monthly GitHub, OpenAI, Mistral and Claude spending and recording project budget rules in AGENTS.md.">
   <meta property="og:url" content="https://ifthenelse.github.io/Tech-budget/">
   <meta property="og:image" content="assets/icon.png">
   <title>Tech Budget</title>
   <link rel="canonical" href="https://ifthenelse.github.io/Tech-budget/">
   <link rel="icon" type="image/png" href="assets/icon.png">
   <link rel="stylesheet" href="assets/showcase.css">
-  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareSourceCode", "url": "https://ifthenelse.github.io/Tech-budget/", "name": "Tech Budget", "description": "Track monthly spending for GitHub, OpenAI, Mistral and Claude, with a default of zero extra spend.", "codeRepository": "https://github.com/ifthenelse/Tech-budget"}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareSourceCode", "url": "https://ifthenelse.github.io/Tech-budget/", "name": "Tech Budget", "description": "Agent skill for tracking monthly GitHub, OpenAI, Mistral and Claude spending and recording project budget rules in AGENTS.md.", "codeRepository": "https://github.com/ifthenelse/Tech-budget"}</script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -31,14 +31,32 @@
   <main class="wrap" id="main">
     <section class="hero" aria-labelledby="title">
       <h1 id="title">Tech<br>Budget</h1>
-      <img src="assets/icon.png" width="384" height="384" alt="">
-      <p class="intro">Track monthly spending for GitHub, OpenAI, Mistral and Claude, with a default of zero extra spend.</p>
+      <img src="assets/icon.png" width="300" height="300" alt="">
+      <p class="intro">Agent skill for tracking monthly GitHub, OpenAI, Mistral and Claude spending and recording project budget rules in AGENTS.md.</p>
     </section>
     <section class="row" id="install">
       <h2>Install</h2>
       <div>
-        <pre tabindex="0"><code>npx skills add ifthenelse/Tech-budget --skill tech-budget -a codex</code></pre>
-        <p><a href="https://github.com/ifthenelse/Tech-budget/blob/main/docs/install.md">Installation guide</a> for Codex, Claude Code, Continue, Cursor, Goose, Hermes Agent, and Aider.</p>
+        <p>Run a command from your project directory with Node.js 22.20 or later and npm.</p>
+        <p><a href="https://skills.sh/ifthenelse/tech-budget/tech-budget">Find Tech Budget on Skills.sh</a>. Run this command to choose an agent.</p>
+        <pre tabindex="0"><code>npx skills add ifthenelse/Tech-budget --skill tech-budget</code></pre>
+        <dl class="install-commands" aria-label="Commands by agent">
+          <div><dt>Claude Code</dt><dd><code>npx skills add ifthenelse/Tech-budget --skill tech-budget -a claude-code</code></dd></div>
+          <div><dt>Cursor</dt><dd><code>npx skills add ifthenelse/Tech-budget --skill tech-budget -a cursor</code></dd></div>
+          <div><dt>Codex</dt><dd><code>npx skills add ifthenelse/Tech-budget --skill tech-budget -a codex</code></dd></div>
+          <div><dt>GitHub Copilot</dt><dd><code>npx skills add ifthenelse/Tech-budget --skill tech-budget -a github-copilot</code></dd></div>
+          <div><dt>Windsurf</dt><dd><code>npx skills add ifthenelse/Tech-budget --skill tech-budget -a windsurf</code></dd></div>
+          <div><dt>Gemini CLI</dt><dd><code>npx skills add ifthenelse/Tech-budget --skill tech-budget -a gemini-cli</code></dd></div>
+          <div><dt>Cline</dt><dd><code>npx skills add ifthenelse/Tech-budget --skill tech-budget -a cline</code></dd></div>
+          <div><dt>Amp</dt><dd><code>npx skills add ifthenelse/Tech-budget --skill tech-budget -a amp</code></dd></div>
+          <div><dt>Antigravity</dt><dd><code>npx skills add ifthenelse/Tech-budget --skill tech-budget -a antigravity</code></dd></div>
+          <div><dt>OpenClaw</dt><dd><code>npx skills add ifthenelse/Tech-budget --skill tech-budget -a openclaw</code></dd></div>
+          <div><dt>Hermes Agent</dt><dd><code>npx skills add ifthenelse/Tech-budget --skill tech-budget -a hermes-agent --global</code></dd></div>
+          <div><dt>Continue</dt><dd><code>npx skills add ifthenelse/Tech-budget --skill tech-budget -a continue</code></dd></div>
+          <div><dt>Goose</dt><dd><code>npx skills add ifthenelse/Tech-budget --skill tech-budget -a goose</code></dd></div>
+        </dl>
+        <p>Hermes Agent installs globally in its active profile. Open or reload your agent and ask it to use <code>tech-budget</code>.</p>
+        <p><a href="https://github.com/ifthenelse/Tech-budget/blob/main/docs/install.md">Aider, manual installation and prerequisites</a></p>
       </div>
     </section>
     <section class="row" id="use">
