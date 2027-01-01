@@ -1,6 +1,6 @@
 ---
 name: tech-budget
-description: Keep GitHub, OpenAI, Mistral and Claude spending within budget (zero extra spend by default) and record the rules in the project's AGENTS.md. Use for tech costs, billing, limits or budgets.
+description: Track monthly GitHub, OpenAI, Mistral and Claude spending and record project budget rules in AGENTS.md. Use for usage, billing, spending limits or monthly budgets. The default is zero extra spend.
 ---
 
 # Tech budget
